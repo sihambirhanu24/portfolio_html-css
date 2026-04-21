@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Siham Birhanu - Junior Frontend Developer & UI Engineer Portfolio">
+  <title>Siham Birhanu | Frontend Developer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="logo">SB<span class="accent-dot">.</span></a>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#projects">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="hero-bg"></div>
+      <div class="container hero-content">
+        <p class="hero-greeting reveal-up">Hello, I'm</p>
+        <h1 class="hero-title reveal-up delay-1">Siham Birhanu</h1>
+        <p class="hero-subtitle reveal-up delay-2">junior Frontend Developer & UI Engineer</p>
+        <p class="hero-desc reveal-up delay-3">I craft accessible, high-performance web experiences with clean architecture and thoughtful design systems.</p>
+        <div class="hero-actions reveal-up delay-4">
+          <a href="#projects" class="btn btn-primary">View My Work</a>
+          <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about section-padding">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>With over 1 years of experience in frontend engineering, I specialize in building scalable design systems, optimizing Core Web Vitals, and translating complex UX requirements into pixel-perfect implementations. I thrive in collaborative environments where code quality meets creative problem-solving.</p>
+            <p>When I'm not shipping features, I'm exploring generative CSS, contributing to open-source tooling, or mentoring junior developers on modern web standards.</p>
+          </div>
+          <div class="skills-container">
+            <h3>Tech Stack & Tools</h3>
+            <div class="skill-tags">
+              <span>HTML5 / CSS3</span>
+              <span>JavaScript</span>
+              <span>TypeScript</span>
+              <span>React / Next.js</span>
+              <span>Figma / Prototyping</span>
+              <span>Git</span>
+              <span>Web Performance</span>
+        
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="projects section-padding">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-img gradient-1"></div>
+            <div class="project-content">
+              <h3>Responsive Login Page</h3>
+              <p>Designed and developed a responsive login page using HTML, CSS, and JavaScript with client-side form validation.</p>
+              <a href="https://github.com/sihambirhanu24/responsive-login.git" class="btn btn-outline" aria-label="View Responsive Login Page case study">View Case Study</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img gradient-2"></div>
+            <div class="project-content">
+              <h3>Student Registration Servlet App</h3>
+              <p>Headless storefront built for performance. Achieves 98+ Lighthouse scores with optimized asset delivery and predictive routing.</p>
+              <a href="https://github.com/sihambirhanu24/StudentRegistrationServletApp.git" class="btn btn-outline" aria-label="View Student Registration Servlet App case study">View Case Study</a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-img gradient-3"></div>
+            <div class="project-content">
+              <h3>QR Code Generator</h3>
+              <p>Real-time QR code generator built with React and integrated with a REST API for dynamic content generation.</p>
+              <a href="https://github.com/sihambirhanu24/QR-generator-using-React.git" class="btn btn-outline" aria-label="View QR Code Generator case study">View Case Study</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact section-padding">
+      <div class="container contact-layout">
+        <div class="contact-info">
+          <h2 class="section-title">Let's Build Something</h2>
+          <p>Have a project in mind or want to discuss frontend architecture? I'm always open to new opportunities, collaborations, and technical consultations.</p>
+          <a href="mailto:sihambirhanu4@gmail.com" class="email-link">sihambirhanu4@gmail.com</a>
+        </div>
+        <form class="contact-form" action="#" method="POST" aria-label="Contact form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="social-links">
+        <a href="https://github.com/sihambirhanu24" aria-label="GitHub">GitHub</a>
+        <a href="https://www.linkedin.com/in/siham-birhanu-044688319" aria-label="LinkedIn">LinkedIn</a>
+        <a href="https://www.instagram.com/siham_birhanu" aria-label="Instagram">Instagram</a>
+        <a href="https://t.me/sunlit24" aria-label="Telegram">Telegram</a>
+      </div>
+      <p class="copyright">&copy; 2026 Siham Birhanu. Crafted with semantic HTML & CSS.</p>
+    </div>
+  </footer>
+</body>
+</html>
